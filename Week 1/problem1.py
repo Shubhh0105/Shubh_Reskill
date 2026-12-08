@@ -66,4 +66,4 @@ def describe_payment(pm: PaymentMethod) -> str:
 #Here if i add a class bank: ifsc : str kind: Literal["bank"] = "bank"
 #and it to paymentprovider and run the asserNever will through an error and wont let me run the
 #code untill i add it in the Switch
-#this is Going to Happen because of The Pyright strict
+
